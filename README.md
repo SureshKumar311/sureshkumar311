@@ -1,53 +1,27 @@
-### Hi there 👋
+# Hi, I'm Suresh Kumar S
 
+I'm a Senior Software Engineer at SmartQ. I build Flutter apps for Android, iOS and the web. Over 7+ years, including freelance and contract work, I've worked on payments, telehealth, insurance and food technology.
 
-<!-- **SureshKumar311/sureshkumar311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
- -->
+## Mobile and web engineering
 
-I am an aspiring Software Engineer from India who is interested in Full Stack Android Development and Web Development.
+- **Accessibility** — At SmartQ, I built a shared Flutter semantics layer that supports screen readers and gives automated tests consistent ways to identify controls.
+- **Performance and cost** — I reduced Firestore costs by approximately 30% by removing redundant reads and unnecessary real-time listeners.
+- **Payments** — At Datamatics, I owned the Aadhaar Enabled Payment System module for Spice Money's Flutter migration and integrated fingerprint scanners across mobile and web.
 
-Here are some ideas to get you started:
+## Open source
 
-- 🔭 I’m currently working on Flutter, dart , backend .
-- 🌱 I’m currently learning Native android , web development.
-<!-- - 👯 I’m looking to collaborate on  -->
-- 🤔 I’m looking for Mobiles and backend projects 
-- 💬 Ask me about Mobile development , firebase ,dart , node js , JS , firestore .
-- 📫 How to reach me: sureshkumar3112001@gmail.com 
-- Skype : live:.cid.5018b611b130bc25
-- Telegram : @sureshkumar31
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+[Flutter Biometric Access](https://github.com/SureshKumar311/flutter_biometric_access_plugin) gives Flutter developers a single Dart API for fingerprint and iris scanners. I designed the plugin for web and Android and implemented the web version.
 
+## Independent AI projects
 
+- **Portfolio MCP Server** — Built a Python and FastMCP service that lets AI agents query holdings and market data through one interface. It integrates Groww and INDmoney APIs, OAuth and Google Sheets.
+- **Personal Knowledge MCP Server** — Adapted an Obsidian plugin so multiple agents can search multilingual notes and update a shared knowledge base.
+- **Self-hosted AI agent** — Deployed Hermes Agent on Oracle Cloud with Docker and Linux. Connected MCP tools, routed requests between local and hosted models, and added context compression.
 
-### 🤝🏻 &nbsp;Connect with Me
+## Tools I use
 
+**Mobile and web** · Flutter, Dart, Flutter Web, BLoC, Riverpod, JavaScript, Platform Channels  
+**Backend and infrastructure** · Firebase, Firestore, Node.js, Express.js, REST APIs, Docker, Linux  
+**AI integrations** · Python, FastMCP, MCP, Ollama, OpenRouter
 
-<a href="mailto:sureshkumar3112001@gmail.com"><img src="https://img.shields.io/badge/-sureshkumar3112001@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
- 
-[<img align="left" alt="anish-m-code | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/sureshkumar311)
-
- 
-<br><br>
-
-<!-- <details>
-<summary>
-  <b>Github Stats and Most Used Languages </b>
-</summary>
-<p align="left"> <img alt="Suresh Github Stats" src="https://github-readme-stats.vercel.app/api?username=SureshKumar311&theme=vision-friendly-dark&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117"/>
- 
- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SureshKumar311&hide=Shell,Makefile)](https://github.com/SureshKumar311)
-
-</details> -->
-
-
-<b>Github Stats and Most Used Languages </b>
-
-
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=SureshKumar311&show_icons=true&theme=tokyonight" /> 
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SureshKumar311&hide=Shell,Makefile)](https://github.com/SureshKumar311)
-
-
-
+[LinkedIn](https://www.linkedin.com/in/sureshkumar311/) · [LeetCode](https://leetcode.com/u/SureshKumar311/)
